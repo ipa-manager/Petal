@@ -20,10 +20,10 @@ Me. I did not use ANY AI WHATSOEVER. I'm not Tim Sweeney!
 
 Actually, yes! These will probably quickly become outdated as I work on this, but here are screenshots of build 0.7.1b4:
 
-![Origami On Home](Screenshots/OrigamiOnHome.png)
-![Origami On Home](Screenshots/OrigamiOnTray.png)
-![Origami On Home](Screenshots/OrigamiOnBrowserwYoutube.png)
-![Origami On Home](Screenshots/OrigamiOnBrowserwWIMB.png)
+![Petal on the home screen](Screenshots/OrigamiOnHome.png)
+![Petal in the app tray](Screenshots/OrigamiOnTray.png)
+![Petal in its shitty browser on youtube](Screenshots/OrigamiOnBrowserwYoutube.png)
+![Origami in its shitty browser on whatismybrowser.com](Screenshots/OrigamiOnBrowserwWIMB.png)
 
 # Why does "Origami" keep appearing
 
