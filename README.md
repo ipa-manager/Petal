@@ -11,3 +11,7 @@ In terms of appearance, it looks quite similar to MD1 on Android 5.0 through 7.0
 The filesystem isn't traditional, but is somewhat similar to iOS if you've ever seen its filesystem (which as a iOS tinkerer myself I love to experiment with legacy iOS devices). For example, main system applications are stored at /Installed/Global/ whereas custom applications installed by the user are located at /opt or /Users/(user)/Installed/.
 
 RAM usage is wonky at times, I don't know why but idling it can be anywhere from 40MiB to 100MiB, which is still pretty reasonable but I wish I knew why the hell it does that.
+
+# Who made this
+
+Me. I did not use ANY AI WHATSOEVER. I'm not Tim Sweeney!
