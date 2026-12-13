@@ -15,3 +15,16 @@ RAM usage is wonky at times, I don't know why but idling it can be anywhere from
 # Who made this
 
 Me. I did not use ANY AI WHATSOEVER. I'm not Tim Sweeney!
+
+# Do you have any screenshots
+
+Actually, yes! These will probably quickly become outdated as I work on this, but here are screenshots of build 0.7.1b4:
+
+![Origami On Home](Screenshots/OrigamiOnHome.png)
+![Origami On Home](Screenshots/OrigamiOnTray.png)
+![Origami On Home](Screenshots/OrigamiOnBrowserwYoutube.png)
+![Origami On Home](Screenshots/OrigamiOnBrowserwWIMB.png)
+
+# Why does "Origami" keep appearing
+
+Origami was the original name of the project, and I stuck with it until this year, 2026. I got curious and decided to search for trademarks and found a very unfortunate discovery... Microsoft made "Origami": Operating system for ultra-mobile PCs. Despite the fact that Microsoft retired this project around ~2010, they STILL HOLD THE TRADEMARK. Because Microsoft Origami was for "ultra-mobile PCs" and MY Origami is for mobile devices, I decided to can the name and just use Petal, which I was already using for the underlying modified Linux kernel. To add salt on the wound, this very month RakuOS (the linux distro) added a desktop called Origami, which is very similar to my launcher... So it's now called Petal. You might still see some Origami branding here and there as I phase it out.
