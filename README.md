@@ -1,7 +1,7 @@
 # Petal
 Petal is a launcher built for Linux handhelds. It is touch-oriented and supports lots of different resolutions. I've personally been working on this for about three years (starting in October of 2023) and originally wanted to keep everything private but I decided why not document some of it. I might even release its source code, actually.
 
-# What IS Petal
+## What IS Petal
 Petal is a launcher, in vein with Android's launcher3, but for Linux devices. I built it mainly for handhelds/smartphone projects that have a touchscreen (whether that be resistive or capacitive, I've only tested this on a capacitive screen but it works nicely on it)
 
 For the most part it uses QML and C++ with a tiny bit of JavaScript (which is embedded in the QML, of course).
@@ -12,11 +12,11 @@ The filesystem isn't traditional, but is somewhat similar to iOS if you've ever 
 
 RAM usage is wonky at times, I don't know why but idling it can be anywhere from 40MiB to 100MiB, which is still pretty reasonable but I wish I knew why the hell it does that.
 
-# Who made this
+## Who made this
 
 Me. I did not use ANY AI WHATSOEVER. I'm not Tim Sweeney!
 
-# Do you have any screenshots
+## Do you have any screenshots
 
 Actually, yes! These will probably quickly become outdated as I work on this, but here are screenshots of build 0.7.1b4:
 
@@ -25,11 +25,11 @@ Actually, yes! These will probably quickly become outdated as I work on this, bu
 ![Petal in its shitty browser on youtube](Screenshots/OrigamiOnBrowserwYoutube.png)
 ![Origami in its shitty browser on whatismybrowser.com](Screenshots/OrigamiOnBrowserwWIMB.png)
 
-# Why does "Origami" keep appearing
+## Why does "Origami" keep appearing
 
-Origami was the original name of the project, and I stuck with it until this year, 2026. I got curious and decided to search for trademarks and found a very unfortunate discovery... Microsoft made "Origami": Operating system for ultra-mobile PCs. Despite the fact that Microsoft retired this project around ~2010, they STILL HOLD THE TRADEMARK. Because Microsoft Origami was for "ultra-mobile PCs" and MY Origami is for mobile devices, I decided to can the name. I looked into Kirigami but found that KDE has a Linux QML tool called that, so I just gave up started using Petal, which I was already using for the name of the underlying modified Linux kernel. To add salt to the wound, this very month RakuOS (the linux distro) added a desktop called Origami, which is very similar to my launcher! Damn you Microsoft and Raku I hate you both! (OK I don't hate you... I still hate Microsoft tho) You might still see some Origami branding here and there as I phase it out.
+Origami was the original name of the project, and I stuck with it until this year, 2026. I got curious and decided to search for trademarks and found a very unfortunate discovery... Microsoft made "Origami": Operating system for ultra-mobile PCs. Despite the fact that Microsoft retired this project around ~2010, they STILL HOLD THE TRADEMARK. Because Microsoft Origami was for "ultra-mobile PCs" and MY Origami is for mobile devices, I decided to can the name. I looked into Kirigami but found that KDE has a Linux QML tool called that, so I just gave up and started using Petal, which I was already using for the name of the underlying modified Linux kernel. To add salt to the wound, this very month RakuOS (the linux distro) added a desktop called Origami, which is very similar to my launcher! Damn you Microsoft and Raku I hate you both! (OK I don't hate you... I still hate Microsoft tho) You might still see some Origami branding here and there as I phase it out.
 
-# How do applications work
+## How do applications work
 
 Applications are located, as previously stated, in /Installed/Global for system-wide apps, and /opt or /Users/(user)/Installed/ for user-specific apps. All apps have the following structure:
 
