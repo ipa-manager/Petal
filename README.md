@@ -22,8 +22,8 @@ Actually, yes! These will probably quickly become outdated as I work on this, bu
 
 ![Petal on the home screen](Screenshots/OrigamiOnHome.png)
 ![Petal in the app tray](Screenshots/OrigamiOnTray.png)
-![Petal in its shitty browser on youtube](Screenshots/OrigamiOnBrowserwYoutube.png)
-![Origami in its shitty browser on whatismybrowser.com](Screenshots/OrigamiOnBrowserwWIMB.png)
+![Petal in its shitty browser on youtube, while i listen to the best soundtrack made by man](Screenshots/OrigamiOnBrowserwYoutube.png)
+![Petal in its shitty browser on whatismybrowser.com](Screenshots/OrigamiOnBrowserwWIMB.png)
 
 ## Why does "Origami" keep appearing
 
